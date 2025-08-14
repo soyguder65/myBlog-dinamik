@@ -1,0 +1,22 @@
+{
+  "name": "dinamik_myblog",
+  "version": "1.0.0",
+  "description": "## Projenin Hedefi: * HTML - CSS kodlarını temel sevideye bilip proje geliştirmekte zorlanan arkadaşlarımız için \"örnek bir web projesi nasıl yapılır\" sorusuna cevap olarak hazırlanmıştır.",
+  "type":"commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start":"node app.js",
+    "dev":"npx nodemon app.js"
+  },
+  "author": "Süleyman Soygüder",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.0.1",
+    "express": "^5.1.0",
+    "express-fileupload": "^1.5.1",
+    "express-handlebars": "^8.0.3",
+    "express-session": "^1.18.1",
+    "mongoose": "^8.16.1"
+  }
+}
